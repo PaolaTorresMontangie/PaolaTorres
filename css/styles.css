@@ -457,7 +457,8 @@ a {
   border-radius: 18px;
   padding: 6px;
   
-  background-color: var(--color-black-soft);
+  /*background-color: var(--color-black-soft);*/
+  background-color:var(--color-text-muted);
   border: 1.5px solid rgba(0,0,0,0.08);
   box-shadow:
     0 40px 80px rgba(0,0,0,0.18),
@@ -485,7 +486,8 @@ a {
   aspect-ratio: 9 / 16;
   width: 25%;  
   
-  background-color: var(--color-black-soft);
+  /* background-color: var(--color-black-soft); */
+  background-color:var(--color-text-muted);
   border: 1.5px solid rgba(0,0,0,0.08);
   box-shadow:
     0 35px 70px rgba(0,0,0,0.28),
